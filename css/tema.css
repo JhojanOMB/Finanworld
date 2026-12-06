@@ -1,16 +1,62 @@
+/* Colores y fuentes: ver @theme en index.html.
+   Aquí solo lo que Tailwind no cubre. */
+
 :root {
   color-scheme: light;
-  --ink: #102a43;
-  --muted: #627d98;
-  --gold: #f4c34e;
-  --gold-dark: #bd8100;
-  --green: #986300;
-  --line: #e6edf2;
-  --surface: #f5f8fa;
-  --shadow: 0 18px 50px rgba(16, 42, 67, .08);
-  --font-sans: "Outfit", "Basic", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
-body.font-sans {
-  font-family: var(--font-sans);
+/* ---------- Skeletons ---------- */
+.skeleton,
+img.img-loading {
+  background: linear-gradient(90deg, #e0f2fe 25%, #f8fafc 37%, #e0f2fe 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+@keyframes shimmer {
+  from { background-position: 100% 0; }
+  to   { background-position: 0 0; }
+}
+
+/* Imagen rota: se oculta sin romper el diseño */
+img.img-failed {
+  visibility: hidden;
+}
+
+/* ---------- Aviso si el CDN de Tailwind no carga ---------- */
+#cdn-banner {
+  display: none;
+}
+
+html[data-cdn-error] #cdn-banner {
+  display: block;
+}
+
+/* ---------- Navegación móvil inferior ---------- */
+[data-mobile-nav] {
+  color: rgb(248 250 252 / .7);
+  transition: color .2s, background-color .2s, transform .2s;
+}
+
+[data-mobile-nav]:hover {
+  color: #f8fafc;
+}
+
+[data-mobile-nav][aria-current="page"] {
+  background: var(--color-solar);
+  color: var(--color-midnight);
+  transform: translateY(-.5rem);
+  box-shadow: 0 8px 20px rgb(11 31 77 / .25);
+}
+
+/* ---------- Movimiento reducido ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

@@ -2,95 +2,128 @@
 <html lang="es" class="scroll-smooth scroll-pt-[5.5rem]">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>FinanWorld - Créditos de libranza para pensionados</title>
   <meta name="description" content="FinanWorld: préstamos por libranza diseñados para pensionados. Rápido, seguro y con asesor personal." />
   <link rel="icon" href="./media/recursos/Logo.ico" type="image/x-icon" />
-  <meta name="theme-color" content="#102a43">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Basic&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="./css/tema.css">
-</head>
-<body class="bg-white pb-24 font-sans text-base leading-relaxed text-slate-800 antialiased md:pb-0">
-  <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 shadow-sm backdrop-blur-md">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-      <div class="flex h-20 items-center justify-between">
-        <a href="./index.html#inicio" class="flex items-center" aria-label="FinanWorld, ir al inicio">
-          <img src="./media/recursos/Logo_completo.ico" alt="FinanWorld" class="h-16 w-48 animate-pulse bg-slate-200 object-contain" />
-        </a>
+  <meta name="theme-color" content="#0b1f4d" />
 
-        <nav class="hidden items-center gap-6 md:flex" aria-label="Navegación principal">
-          <a href="./index.html#requisitos" class="text-sm font-semibold text-slate-600 transition hover:text-sky-950">Requisitos</a>
-          <a href="./index.html#beneficios" class="text-sm font-semibold text-slate-600 transition hover:text-sky-950">Beneficios</a>
-          <a href="./index.html#proceso" class="text-sm font-semibold text-slate-600 transition hover:text-sky-950">Cómo funciona</a>
-          <a href="./index.html#faq" class="text-sm font-semibold text-slate-600 transition hover:text-sky-950">Preguntas</a>
-          <a id="openContact" href="./index.html?pagina=inicio&amp;contacto=1" class="ml-2 inline-flex min-h-11 items-center gap-2 rounded-xl bg-amber-400 px-4 py-2 text-sm font-bold text-sky-950 shadow-md transition hover:-translate-y-0.5 hover:bg-amber-500 hover:shadow-lg">
-            <i class="fa-solid fa-comments" aria-hidden="true"></i> Habla con un asesor
-          </a>
-        </nav>
-      </div>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+  <!-- Si el CDN de Tailwind falla, se activa el aviso de tema.css -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"
+          onerror="document.documentElement.dataset.cdnError = 'true'"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-cobalt: #1d4ed8;
+      --color-midnight: #0b1f4d;
+      --color-solar: #facc15;
+      --color-teal: #14b8a6;
+      --color-snow: #f8fafc;
+      --color-sky: #e0f2fe;
+      --color-ink: #0f172a;
+      --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+    }
+  </style>
+  <link rel="stylesheet" href="./css/tema.css" />
+</head>
+<body class="bg-snow pb-24 font-sans text-base leading-relaxed text-ink antialiased md:pb-0">
+  <a href="#inicio"
+     class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-solar focus:px-4 focus:py-2 focus:font-bold">
+    Ir al contenido
+  </a>
+
+  <div id="cdn-banner" role="status" class="bg-solar/30 px-4 py-2 text-center text-sm text-midnight">
+    Algunos estilos no se cargaron. El contenido sigue disponible.
+  </div>
+
+  <header class="sticky top-0 z-40 border-b border-midnight/10 bg-snow/90 backdrop-blur-md">
+    <div class="mx-auto flex h-20 max-w-6xl items-center justify-between px-6">
+      <a href="./index.html#inicio" class="flex items-center" aria-label="FinanWorld, ir al inicio">
+        <img src="./media/recursos/Logo_completo.ico" alt="FinanWorld" class="h-16 w-48 object-contain" />
+      </a>
+
+      <nav class="hidden items-center gap-6 md:flex" aria-label="Navegación principal">
+        <a href="./index.html#requisitos" class="text-sm font-semibold text-midnight/70 transition hover:text-midnight">Requisitos</a>
+        <a href="./index.html#beneficios" class="text-sm font-semibold text-midnight/70 transition hover:text-midnight">Beneficios</a>
+        <a href="./index.html#proceso" class="text-sm font-semibold text-midnight/70 transition hover:text-midnight">Cómo funciona</a>
+        <a href="./index.html#faq" class="text-sm font-semibold text-midnight/70 transition hover:text-midnight">Preguntas</a>
+        <a id="openContact" href="./index.html?pagina=inicio&amp;contacto=1"
+           class="ml-2 inline-flex min-h-11 items-center gap-2 rounded-full bg-cobalt px-5 py-2 text-sm font-bold text-snow transition hover:bg-midnight">
+          <i class="fa-solid fa-comments" aria-hidden="true"></i> Habla con un asesor
+        </a>
+      </nav>
     </div>
   </header>
 
-  <div id="pageContent" data-page-container aria-busy="true">
-    <div class="flex min-h-64 items-center justify-center gap-3 p-6 text-slate-500" role="status" aria-live="polite">
-      <span class="size-5 animate-spin rounded-full border-2 border-slate-200 border-t-amber-600" aria-hidden="true"></span>
-      Cargando página...
+  <!-- Skeleton inicial: componentes.js lo reemplaza por la página real -->
+  <div id="pageContent" data-page-container aria-busy="true" role="status" aria-live="polite">
+    <div class="mx-auto grid max-w-6xl gap-12 px-6 py-16 lg:grid-cols-2 lg:py-24">
+      <div class="space-y-5">
+        <div class="skeleton h-4 w-40 rounded"></div>
+        <div class="skeleton h-14 w-full rounded-xl"></div>
+        <div class="skeleton h-14 w-4/5 rounded-xl"></div>
+        <div class="skeleton h-5 w-full max-w-md rounded"></div>
+        <div class="skeleton h-5 w-3/5 max-w-sm rounded"></div>
+        <div class="flex gap-3 pt-4">
+          <div class="skeleton h-12 w-44 rounded-full"></div>
+          <div class="skeleton h-12 w-36 rounded-full"></div>
+        </div>
+      </div>
+      <div class="skeleton aspect-[4/5] w-full rounded-[2.5rem]"></div>
     </div>
+    <p class="sr-only">Cargando contenido…</p>
   </div>
 
-  <footer class="bg-[#102a43] py-10 text-slate-100">
-    <div class="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-4 sm:px-6 md:grid-cols-3 lg:px-8">
+  <footer class="bg-midnight py-12 text-snow">
+    <div class="mx-auto grid max-w-6xl grid-cols-1 gap-8 px-6 md:grid-cols-3">
       <div>
-        <div class="text-lg font-semibold">FinanWorld</div>
-        <div class="mt-2 text-sm leading-relaxed text-slate-300">
+        <div class="text-lg font-bold">FinanWorld</div>
+        <p class="mt-2 text-sm leading-relaxed text-snow/70">
           Créditos de libranza para pensionados. Transparencia, seguridad y asesoría personalizada.
-        </div>
+        </p>
       </div>
-      <div>
+      <div class="text-sm">
         <div class="font-semibold">Contacto</div>
-        <div class="mt-2 text-sm">
-          Tel: <a class="text-amber-300 transition hover:text-white" href="tel:+573004520993">+57 300 452 0993</a>
-        </div>
-        <div class="text-sm">
-          Email: <a class="text-amber-300 transition hover:text-white" href="mailto:Gerencia@finanworld.com">Gerencia@finanworld.com</a>
-        </div>
+        <p class="mt-2">Tel: <a class="text-solar transition hover:text-snow" href="tel:+573004520993">+57 300 452 0993</a></p>
+        <p>Email: <a class="text-solar transition hover:text-snow" href="mailto:Gerencia@finanworld.com">Gerencia@finanworld.com</a></p>
       </div>
-      <div class="space-y-1 text-right md:text-left">
-        <nav class="flex flex-wrap justify-end gap-x-4 gap-y-1 text-sm md:justify-start" aria-label="Información legal">
-          <a class="text-amber-300 transition hover:text-white hover:underline" href="./index.html?pagina=legales#privacidad">Privacidad y datos</a>
-          <a class="text-amber-300 transition hover:text-white hover:underline" href="./index.html?pagina=legales#terminos">Términos</a>
-          <a class="text-amber-300 transition hover:text-white hover:underline" href="./index.html?pagina=legales#cookies">Cookies</a>
-          <button id="manageCookiePreferences" type="button" class="text-amber-300 transition hover:text-white hover:underline">Preferencias de cookies</button>
+      <div class="space-y-2 text-sm md:text-right">
+        <nav class="flex flex-wrap gap-x-4 gap-y-1 md:justify-end" aria-label="Información legal">
+          <a class="text-solar transition hover:text-snow hover:underline" href="./index.html?pagina=legales#privacidad">Privacidad y datos</a>
+          <a class="text-solar transition hover:text-snow hover:underline" href="./index.html?pagina=legales#terminos">Términos</a>
+          <a class="text-solar transition hover:text-snow hover:underline" href="./index.html?pagina=legales#cookies">Cookies</a>
+          <button id="manageCookiePreferences" type="button" class="text-solar transition hover:text-snow hover:underline">Preferencias de cookies</button>
         </nav>
-        <div class="text-sm">© <span id="year"></span> FinanWorld. Todos los derechos reservados.</div>
-        <div class="text-sm">
+        <p>© <span id="year"></span> FinanWorld. Todos los derechos reservados.</p>
+        <p>
           Hecho por
-          <a href="https://jhojanomb.github.io/JOMB/" target="_blank" rel="noopener" class="font-semibold text-amber-300 transition hover:text-white hover:underline">
-            JOMB
-          </a>
-        </div>
+          <a href="https://jhojanomb.github.io/JOMB/" target="_blank" rel="noopener" class="font-semibold text-solar transition hover:text-snow hover:underline">JOMB</a>
+        </p>
       </div>
     </div>
   </footer>
 
-  <aside id="cookieNotice" class="fixed inset-x-4 bottom-4 z-50 mx-auto hidden max-w-3xl rounded-2xl border border-amber-200 bg-white p-5 shadow-2xl sm:inset-x-6 sm:bottom-6" aria-labelledby="cookieNoticeTitle" role="region">
+  <aside id="cookieNotice" role="region" aria-labelledby="cookieNoticeTitle"
+         class="fixed inset-x-4 bottom-4 z-50 mx-auto hidden max-w-3xl rounded-2xl border border-midnight/10 bg-snow p-5 shadow-2xl sm:inset-x-6 sm:bottom-6">
     <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
       <div>
-        <h2 id="cookieNoticeTitle" class="font-bold text-sky-950">Aviso sobre cookies y almacenamiento</h2>
-        <p class="mt-1 text-sm leading-relaxed text-slate-600">
-          No hay cookies opcionales de analítica o publicidad activas. Elige “Sí, acepto” o “Solo necesarias”; guardaremos tu preferencia en este navegador.
-          <a href="./index.html?pagina=legales#cookies" class="font-semibold text-sky-900 underline underline-offset-2">Conoce los detalles</a>.
+        <h2 id="cookieNoticeTitle" class="font-bold text-midnight">Aviso sobre cookies y almacenamiento</h2>
+        <p class="mt-1 text-sm leading-relaxed text-midnight/70">
+          No hay cookies opcionales de analítica o publicidad activas. Tu elección se guarda en este navegador.
+          <a href="./index.html?pagina=legales#cookies" class="font-semibold text-midnight underline underline-offset-2">Conoce los detalles</a>.
         </p>
       </div>
       <div class="flex shrink-0 flex-col gap-2 sm:flex-row">
-        <button id="acceptNecessaryCookies" type="button" class="inline-flex min-h-11 items-center justify-center rounded-xl border border-slate-300 bg-white px-4 py-2.5 font-bold text-sky-950 transition hover:bg-slate-100 focus:outline-none focus:ring-4 focus:ring-slate-200">
+        <button id="acceptNecessaryCookies" type="button"
+                class="min-h-11 rounded-full border border-midnight/20 px-5 py-2.5 font-bold text-midnight transition hover:bg-midnight/5">
           Solo necesarias
         </button>
-        <button id="acceptAllCookies" type="button" class="inline-flex min-h-11 items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 font-bold text-sky-950 transition hover:bg-amber-500 focus:outline-none focus:ring-4 focus:ring-amber-200">
+        <button id="acceptAllCookies" type="button"
+                class="min-h-11 rounded-full bg-solar px-5 py-2.5 font-bold text-midnight transition hover:bg-cobalt hover:text-snow">
           Sí, acepto
         </button>
       </div>
