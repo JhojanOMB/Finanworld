@@ -18,6 +18,20 @@
   const TIMEOUT_MS = 10000;
   const requestedPage = new URL(window.location.href).searchParams.get('pagina') || 'inicio';
 
+  const updateMobileNavigation = () => {
+    const links = document.querySelectorAll('[data-mobile-nav][data-mobile-section]');
+    const section = window.location.hash.slice(1) || 'inicio';
+    const useSections = requestedPage === 'inicio';
+
+    links.forEach(link => {
+      if (useSections && link.dataset.mobileSection === section) {
+        link.setAttribute('aria-current', 'page');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
+  };
+
   const setBusy = busy => pageContainer.setAttribute('aria-busy', String(busy));
 
   const finishPageLoad = () => {
@@ -107,6 +121,8 @@
       document.documentElement.dataset.activePage = requestedPage;
       if (template.dataset.title) document.title = template.dataset.title;
 
+      updateMobileNavigation();
+
       const meta = document.querySelector('meta[name="description"]');
       if (meta && template.dataset.description) meta.content = template.dataset.description;
     } catch (error) {
@@ -125,4 +141,6 @@
     console.error('[FinanWorld] Error inesperado al cargar la página:', error);
     finishPageLoad();
   });
+
+  window.addEventListener('hashchange', updateMobileNavigation);
 })();

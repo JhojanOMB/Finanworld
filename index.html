@@ -78,6 +78,35 @@
     <p class="sr-only">Cargando contenido…</p>
   </div>
 
+  <nav aria-label="Navegación inferior"
+       class="fixed bottom-0 left-1/2 z-40 hidden h-[calc(4.25rem+env(safe-area-inset-bottom))] w-full max-w-3xl -translate-x-1/2 items-end justify-around rounded-t-[1.5rem] border-x border-t border-snow/15 bg-midnight px-2 pb-[env(safe-area-inset-bottom)] shadow-[0_-12px_32px_rgba(11,31,77,.22)] max-md:flex"
+       data-site-mobile-nav>
+    <a href="./index.html#inicio" data-mobile-nav data-mobile-section="inicio"
+       aria-label="Inicio"
+       class="flex h-[4.25rem] min-w-[4.25rem] flex-col items-center justify-center gap-1 rounded-2xl px-2 text-snow/70">
+      <span class="grid size-9 place-items-center rounded-full"><i class="fa-solid fa-house text-base" aria-hidden="true"></i></span>
+      <span class="text-[0.65rem] font-bold leading-none">Inicio</span>
+    </a>
+    <a href="./index.html#proceso" data-mobile-nav data-mobile-section="proceso"
+       aria-label="Cómo funciona"
+       class="flex h-[4.25rem] min-w-[4.25rem] flex-col items-center justify-center gap-1 rounded-2xl px-2 text-snow/70">
+      <span class="grid size-9 place-items-center rounded-full"><i class="fa-solid fa-list-check text-base" aria-hidden="true"></i></span>
+      <span class="text-[0.65rem] font-bold leading-none">Proceso</span>
+    </a>
+    <a href="./index.html#beneficios" data-mobile-nav data-mobile-section="beneficios"
+       aria-label="Beneficios"
+       class="flex h-[4.25rem] min-w-[4.25rem] flex-col items-center justify-center gap-1 rounded-2xl px-2 text-snow/70">
+      <span class="grid size-9 place-items-center rounded-full"><i class="fa-solid fa-hand-holding-heart text-base" aria-hidden="true"></i></span>
+      <span class="text-[0.65rem] font-bold leading-none">Beneficios</span>
+    </a>
+    <a id="openContactBottom" href="./index.html?pagina=inicio&amp;contacto=1" data-mobile-nav
+       aria-label="Habla con un asesor"
+       class="flex h-[4.25rem] min-w-[4.25rem] flex-col items-center justify-center gap-1 rounded-2xl px-2 text-snow/70">
+      <span class="grid size-9 place-items-center rounded-full"><i class="fa-solid fa-comments text-base" aria-hidden="true"></i></span>
+      <span class="text-[0.65rem] font-bold leading-none">Asesor</span>
+    </a>
+  </nav>
+
   <footer class="bg-midnight py-12 text-snow">
     <div class="mx-auto grid max-w-6xl grid-cols-1 gap-8 px-6 md:grid-cols-3">
       <div>

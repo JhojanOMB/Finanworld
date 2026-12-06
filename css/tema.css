@@ -3,6 +3,10 @@
 
 :root {
   color-scheme: light;
+  --color-cobalt: #1d4ed8;
+  --color-midnight: #0b1f4d;
+  --color-solar: #facc15;
+  --color-snow: #f8fafc;
 }
 
 /* ---------- Skeletons ---------- */
@@ -45,8 +49,22 @@ html[data-cdn-error] #cdn-banner {
 [data-mobile-nav][aria-current="page"] {
   background: var(--color-solar);
   color: var(--color-midnight);
-  transform: translateY(-.5rem);
-  box-shadow: 0 8px 20px rgb(11 31 77 / .25);
+  box-shadow: none;
+}
+
+[data-mobile-nav][aria-current="page"] span:first-child {
+  background: rgb(11 31 77 / .08);
+}
+
+[data-site-mobile-nav] {
+  padding-top: .25rem;
+  overflow: hidden;
+}
+
+@media (max-width: 767px) {
+  #cookieNotice {
+    bottom: calc(5.25rem + env(safe-area-inset-bottom)) !important;
+  }
 }
 
 /* ---------- Movimiento reducido ---------- */
